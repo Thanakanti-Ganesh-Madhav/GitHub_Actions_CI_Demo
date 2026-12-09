@@ -1,6 +1,6 @@
 import pytest
 
-from src.calculator import add, divide, multiply, subtract
+from src.calculator import add, divide, multiply, square, subtract
 
 
 def test_addition():
@@ -22,3 +22,6 @@ def test_division():
 def test_division_by_zero():
     with pytest.raises(ValueError):
         divide(10, 0)
+
+def test_square():
+    assert square(5) == 25
