@@ -17,3 +17,7 @@ def divide(a, b):
 
 def square(a):
     return a * a
+
+def faulty_function():
+    unused_variable = 100
+    return 10
